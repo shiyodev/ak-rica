@@ -43,8 +43,8 @@ jobs:
             avatars
             ui/infrastructure/skill
 
-      # Status Check
-      - name: Check Fetch Result
+      # Exit on Failure
+      - name: Exit on Fetch Failure
         if: steps.gamedata.outcome == 'failure' || steps.assets.outcome == 'failure'
         run: exit 1
 

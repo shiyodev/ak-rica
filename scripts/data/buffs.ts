@@ -1,9 +1,11 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import path, { dirname } from 'node:path'
+import { format, resolveConfig } from 'prettier'
 import { gamedata } from '@/scripts/utils/data-store'
 import { processResult } from '@/scripts/utils/results'
 
 const outFile = path.resolve('src/data', 'buffs.gen.json')
+const prettierOptions = await resolveConfig(outFile)
 const { buffs, chars } = gamedata.load.buildingData()
 
 // Get target value
@@ -14,7 +16,13 @@ const buffIds = Object.values(chars)
 
 // Write JSON
 mkdirSync(dirname(outFile), { recursive: true })
-writeFileSync(outFile, JSON.stringify(buffs, null, 2) + '\n')
+writeFileSync(
+  outFile,
+  await format(JSON.stringify(buffs), {
+    ...prettierOptions,
+    filepath: outFile,
+  }),
+)
 
 processResult(
   'Base skills processed',

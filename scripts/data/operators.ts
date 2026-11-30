@@ -1,11 +1,9 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import path, { dirname } from 'node:path'
-import { format, resolveConfig } from 'prettier'
 import { gamedata } from '@/scripts/utils/data-store'
 import { processResult } from '@/scripts/utils/results'
 
 const outFile = path.resolve('src/data', 'operators.gen.json')
-const prettierOptions = await resolveConfig(outFile)
 
 const { chars } = gamedata.load.buildingData()
 const charNameMap = gamedata.load.characterTable()
@@ -21,13 +19,7 @@ for (const [id, { buffChar }] of Object.entries(chars)) {
 
 // Write JSON
 mkdirSync(dirname(outFile), { recursive: true })
-writeFileSync(
-  outFile,
-  await format(JSON.stringify(data), {
-    ...prettierOptions,
-    filepath: outFile,
-  }),
-)
+writeFileSync(outFile, JSON.stringify(data, null, 2) + '\n')
 
 processResult(
   'Processed operators with base skills',

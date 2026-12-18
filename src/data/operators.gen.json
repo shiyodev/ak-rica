@@ -8719,5 +8719,44 @@
         ]
       }
     ]
+  },
+  "char_4229_aphris": {
+    "name": "Aphrissa",
+    "buffs": [
+      {
+        "buffData": [
+          {
+            "buffId": "manu_formula_spd[214]",
+            "cond": { "phase": "PHASE_0", "level": 1 }
+          }
+        ]
+      },
+      {
+        "buffData": [
+          {
+            "buffId": "workshop_formula_device[050]",
+            "cond": { "phase": "PHASE_2", "level": 1 }
+          }
+        ]
+      }
+    ]
+  },
+  "char_4234_pedro": {
+    "name": "Pedro",
+    "buffs": [
+      {
+        "buffData": [
+          {
+            "buffId": "train_spd&profession3[190]",
+            "cond": { "phase": "PHASE_0", "level": 1 }
+          },
+          {
+            "buffId": "train_spd&profession3[191]",
+            "cond": { "phase": "PHASE_2", "level": 1 }
+          }
+        ]
+      },
+      { "buffData": [] }
+    ]
   }
 }

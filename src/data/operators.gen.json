@@ -8758,5 +8758,26 @@
       },
       { "buffData": [] }
     ]
+  },
+  "char_4230_mcnist": {
+    "name": "Mechanist",
+    "buffs": [
+      {
+        "buffData": [
+          {
+            "buffId": "manu_formula_spd[011]",
+            "cond": { "phase": "PHASE_0", "level": 1 }
+          }
+        ]
+      },
+      {
+        "buffData": [
+          {
+            "buffId": "manu_prod_cost_min[001]",
+            "cond": { "phase": "PHASE_2", "level": 1 }
+          }
+        ]
+      }
+    ]
   }
 }

@@ -2243,6 +2243,17 @@
     "targetGroupSortId": 2,
     "targets": ["F_EXP"]
   },
+  "manu_formula_spd[011]": {
+    "buffId": "manu_formula_spd[011]",
+    "buffName": "Combat Guidance Video",
+    "skillIcon": "bskill_man_exp2",
+    "buffCategory": "OUTPUT",
+    "roomType": "MANUFACTURE",
+    "description": "When this Operator is assigned to a Factory, <@cc.kw>Battle Record</> formula related productivity <@cc.vup>+30%</>",
+    "efficiency": 30,
+    "targetGroupSortId": 2,
+    "targets": ["F_EXP"]
+  },
   "manu_formula_spd[020]": {
     "buffId": "manu_formula_spd[020]",
     "buffName": "Boxing Guidance Video",
@@ -2484,6 +2495,17 @@
     "efficiency": 0,
     "targetGroupSortId": 2,
     "targets": ["F_EXP"]
+  },
+  "manu_prod_cost_min[001]": {
+    "buffId": "manu_prod_cost_min[001]",
+    "buffName": "'I overslept'",
+    "skillIcon": "bskill_man_spd_mechanist",
+    "buffCategory": "OUTPUT",
+    "roomType": "MANUFACTURE",
+    "description": "When this Operator is assigned to a Factory, if a single work session reaches <@cc.vup>12</> hours, productivity <@cc.vup>+10%</>",
+    "efficiency": 0,
+    "targetGroupSortId": 0,
+    "targets": ["F_GOLD", "F_EXP", "F_DIAMOND"]
   },
   "manu_formula_spd[200]": {
     "buffId": "manu_formula_spd[200]",
